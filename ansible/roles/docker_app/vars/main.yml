@@ -1,0 +1,4 @@
+docker_image: "nginxdemos/hello"   # public image — swap with your own ECR image later
+container_name: "myapp"
+host_port: 80
+container_port: 80

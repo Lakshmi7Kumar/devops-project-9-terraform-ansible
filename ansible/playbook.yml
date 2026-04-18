@@ -1,0 +1,6 @@
+---
+- name: Configure EC2 and deploy Docker app
+  hosts: all
+  gather_facts: true
+  roles:
+    - docker_app
